@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="110" src="apps/desktop/packaging/icons/stable/128x128@2x.png" alt="anarlog icon" />
+<img width="110"  src="apps/desktop/packaging/icons/stable/128x128@2x.png" alt="anarlog icon" />
 
 <h1>anarlog</h1>
 
