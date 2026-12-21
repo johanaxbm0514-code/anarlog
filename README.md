@@ -4,7 +4,7 @@
 
 <h1>anarlog</h1>
 
-<p><b>The local-first, open-source AI notepad for meetings.</b></p>
+<p><b>The local-first, open-source AI notepad for meetings.</b></p> 
 
 <p>
     <a href="https://anarlog.so">Website</a>
