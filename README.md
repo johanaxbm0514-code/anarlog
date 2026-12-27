@@ -9,7 +9,7 @@
 <p>
     <a href="https://anarlog.so">Website</a>
     &nbsp;•&nbsp;  
-    <a href="https://anarlog.so/download">Download</a>
+    <a  href="https://anarlog.so/download">Download</a>
     &nbsp;•&nbsp;
     <a href="https://docs.anarlog.so">Docs</a>
     &nbsp;•&nbsp;
