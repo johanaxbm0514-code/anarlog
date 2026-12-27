@@ -3,7 +3,7 @@
 <img width="110"  src="apps/desktop/packaging/icons/stable/128x128@2x.png" alt="anarlog icon" />
 
 <h1>anarlog</h1>
-
+ 
 <p><b>The local-first, open-source AI notepad for meetings.</b></p> 
 
 <p>
